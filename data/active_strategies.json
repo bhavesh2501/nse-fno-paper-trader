@@ -1,0 +1,21 @@
+{
+  "generatedAtIst": "2026-12-07 00:42 IST",
+  "strategies": [
+    {
+      "id": "vwap_ema_momentum",
+      "status": "VALIDATED",
+      "sizeMultiplier": 1,
+      "metrics": {
+        "trades": 117,
+        "wins": 51,
+        "losses": 66,
+        "winRate": 43.59,
+        "netPnl": 54713.57,
+        "returnPct": 10.94,
+        "profitFactor": 1.23,
+        "maxDrawdownPct": 9.78,
+        "sharpe": 1.20
+      }
+    }
+  ]
+}

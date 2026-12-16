@@ -1,0 +1,1 @@
+trade_id,strategy,symbol,contract,side,qty,entry_time_ist,exit_time_ist,entry_price,exit_price,gross_pnl,fees,net_pnl,exit_reason,notes

@@ -1,0 +1,20 @@
+{
+  "createdAtIst": "2026-12-16 10:07 IST",
+  "lastRunIst": null,
+  "lastDailySummaryDateIst": null,
+  "tradeSeq": 0,
+  "currency": "INR",
+  "startingCapital": 500000,
+  "cash": 500000,
+  "dayDateIst": "2026-12-16",
+  "dayStartEquity": 500000,
+  "realizedPnl": 0,
+  "totalFees": 0,
+  "peakEquity": 500000,
+  "maxDrawdownPct": 0,
+  "openPositions": [],
+  "closedTrades": [],
+  "lastProcessedBar": {},
+  "lastVix": 14.0,
+  "recentRuns": []
+}
