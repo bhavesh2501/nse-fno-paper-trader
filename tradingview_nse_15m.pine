@@ -1,0 +1,54 @@
+//@version=5
+// NSE 15-Min VWAP + EMA Trend Pullback Momentum (AlgoTest / Paper Trading Ready)
+// Apply on 15-minute chart of NIFTY, BANKNIFTY, ICICIBANK, RELIANCE, LT, or SBIN (NSE)
+strategy("NSE 15m VWAP + EMA Momentum", overlay=true, initial_capital=500000, default_qty_type=strategy.fixed, default_qty_value=1)
+
+// Inputs
+adxMin      = input.float(20.0, "Min ADX")
+atrLen      = input.int(14, "ATR Length")
+slAtrMult   = input.float(1.6, "Stop Loss (x ATR)")
+tpAtrMult   = input.float(3.2, "Target (x ATR)")
+entrySess   = input.session("0925-1445", "Entry Window (IST)")
+squareOff   = input.session("1515-1530", "Mandatory Square-Off (IST)")
+
+// Indicators
+ema9   = ta.ema(close, 9)
+ema20  = ta.ema(close, 20)
+ema50  = ta.ema(close, 50)
+rsi14  = ta.rsi(close, 14)
+atr14  = ta.atr(atrLen)
+vwapVal = ta.vwap(hlc3)
+[diPlus, diMinus, adxVal] = ta.dmi(14, 14)
+
+// Time Filters (IST)
+inEntryWindow = not na(time(timeframe.period, entrySess, "Asia/Kolkata"))
+inSquareOff   = not na(time(timeframe.period, squareOff, "Asia/Kolkata"))
+
+// Signals (Evaluated on closed 15m candle)
+bullCross    = ta.crossover(ema9, ema20)
+bullPullback = ema9 > ema20 and low[1] <= ema20 * 1.001 and close > ema9 and close > open
+longCond     = inEntryWindow and adxVal >= adxMin and close > vwapVal and ema20 > ema50 and rsi14 >= 52 and rsi14 <= 70 and (bullCross or bullPullback)
+
+bearCross    = ta.crossunder(ema9, ema20)
+bearPullback = ema9 < ema20 and high[1] >= ema20 * 0.999 and close < ema9 and close < open
+shortCond    = inEntryWindow and adxVal >= adxMin and close < vwapVal and ema20 < ema50 and rsi14 <= 48 and rsi14 >= 30 and (bearCross or bearPullback)
+
+// Orders + Alerts (Hook these alerts to AlgoTest Signals Webhook)
+if longCond and strategy.position_size == 0
+    strategy.entry("LONG_CE", strategy.long, alert_message="BUY_CE")
+    strategy.exit("EXIT_CE", "LONG_CE", stop=close - slAtrMult * atr14, limit=close + tpAtrMult * atr14, alert_message="EXIT_CE")
+
+if shortCond and strategy.position_size == 0
+    strategy.entry("SHORT_PE", strategy.short, alert_message="BUY_PE")
+    strategy.exit("EXIT_PE", "SHORT_PE", stop=close + slAtrMult * atr14, limit=close - tpAtrMult * atr14, alert_message="EXIT_PE")
+
+if inSquareOff and strategy.position_size != 0
+    strategy.close_all(comment="EOD_315PM", alert_message="EXIT_ALL")
+
+// Plots
+plot(ema9,  "EMA 9",  color=color.new(color.aqua, 0))
+plot(ema20, "EMA 20", color=color.new(color.orange, 0))
+plot(ema50, "EMA 50", color=color.new(color.purple, 0))
+plot(vwapVal, "VWAP", color=color.new(color.yellow, 0), linewidth=2)
+plotshape(longCond and strategy.position_size == 0,  "BUY CE", style=shape.triangleup,   location=location.belowbar, color=color.green, size=size.small, text="CE")
+plotshape(shortCond and strategy.position_size == 0, "BUY PE", style=shape.triangledown, location=location.abovebar, color=color.red,   size=size.small, text="PE")

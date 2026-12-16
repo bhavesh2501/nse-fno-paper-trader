@@ -1,0 +1,81 @@
+{
+  "timezone": "Asia/Kolkata",
+  "market": "nse_fno",
+  "interval": "15m",
+  "range": "10d",
+  "currency": "INR",
+  "starting_capital": 500000,
+  "risk_per_trade_pct": 0.015,
+  "max_daily_loss_pct": 0.04,
+  "max_margin_utilization": 0.70,
+  "max_open_positions": 4,
+  "market_open_ist": "09:15",
+  "last_entry_ist": "14:45",
+  "square_off_ist": "15:15",
+  "market_close_ist": "15:25",
+  "daily_summary_ist": "19:00",
+  "risk_free_rate": 0.0675,
+  "brokerage_per_order": 20,
+  "futures_stt_sell": 0.0002,
+  "options_stt_sell": 0.001,
+  "futures_other_charges": 0.00005,
+  "options_other_charges": 0.0006,
+  "futures_slippage_bps": 2,
+  "options_slippage_pct": 0.0035,
+  "symbols": {
+    "NIFTY": {
+      "yahoo_symbol": "^NSEI",
+      "is_stock": false,
+      "lot_size": 75,
+      "strike_step": 50,
+      "futures_margin_pct": 0.12,
+      "spread_margin_per_lot": 65000,
+      "expiry_weekday": 4
+    },
+    "BANKNIFTY": {
+      "yahoo_symbol": "^NSEBANK",
+      "is_stock": false,
+      "lot_size": 30,
+      "strike_step": 100,
+      "futures_margin_pct": 0.12,
+      "spread_margin_per_lot": 75000,
+      "expiry_weekday": 3
+    },
+    "ICICIBANK": {
+      "yahoo_symbol": "ICICIBANK.NS",
+      "is_stock": true,
+      "lot_size": 700,
+      "strike_step": 20,
+      "futures_margin_pct": 0.18,
+      "spread_margin_per_lot": 85000,
+      "expiry_weekday": 4
+    },
+    "RELIANCE": {
+      "yahoo_symbol": "RELIANCE.NS",
+      "is_stock": true,
+      "lot_size": 500,
+      "strike_step": 20,
+      "futures_margin_pct": 0.18,
+      "spread_margin_per_lot": 85000,
+      "expiry_weekday": 4
+    },
+    "LT": {
+      "yahoo_symbol": "LT.NS",
+      "is_stock": true,
+      "lot_size": 150,
+      "strike_step": 50,
+      "futures_margin_pct": 0.18,
+      "spread_margin_per_lot": 85000,
+      "expiry_weekday": 4
+    },
+    "SBIN": {
+      "yahoo_symbol": "SBIN.NS",
+      "is_stock": true,
+      "lot_size": 750,
+      "strike_step": 10,
+      "futures_margin_pct": 0.20,
+      "spread_margin_per_lot": 85000,
+      "expiry_weekday": 4
+    }
+  }
+}
