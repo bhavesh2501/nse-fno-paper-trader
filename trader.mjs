@@ -3,6 +3,7 @@
 // Usage:
 //   node trader.mjs --run            (execute one live 15-min paper-trading cycle)
 //   node trader.mjs --report         (print current daily summary report)
+//   node trader.mjs --recap          (send current daily recap to Telegram immediately)
 //   node trader.mjs --test-telegram  (send a test message to Telegram)
 
 import fs from 'node:fs';
@@ -386,6 +387,21 @@ async function main() {
     return;
   }
 
+  if (args.includes('--recap')) {
+    if (!isTelegramConfigured()) {
+      console.log('Telegram not configured. Set TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID.');
+      return;
+    }
+    const statusObj = {
+      status: isNseMarketOpen(nowMs, cfg)
+        ? `OPEN 15m (VIX ${(book.lastVix || 14.0).toFixed(2)}%)`
+        : 'CLOSED (Mon-Fri 09:15-15:25 IST)'
+    };
+    const res = await sendTelegram(formatDailyTelegram(book, statusObj, nowMs));
+    console.log('Telegram manual recap result:', res.sent ? 'SENT' : `FAILED (${res.error || 'unknown'})`);
+    return;
+  }
+
   const events = [];
   const tradeAlerts = [];
   const statusObj = await runCycle(book, activeStrats, cfg, nowMs, events, tradeAlerts);
@@ -400,15 +416,18 @@ async function main() {
   if (book.recentRuns.length > 50) book.recentRuns = book.recentRuns.slice(-50);
 
   if (tradeAlerts.length > 0 && isTelegramConfigured()) {
-    await sendTelegram(`🇮🇳 NSE F&O 15m Alert (${book.lastRunIst})\n` + tradeAlerts.map(a => `• ${a}`).join('\n'));
+    const alertRes = await sendTelegram(`🇮🇳 NSE F&O 15m Alert (${book.lastRunIst})\n` + tradeAlerts.map(a => `• ${a}`).join('\n'));
+    console.log('Telegram trade alert:', alertRes.sent ? 'SENT' : `FAILED (${alertRes.error || 'unknown'})`);
   }
 
   const summaryTime = cfg.daily_summary_ist || '19:00';
   if (ist.hmStr >= summaryTime && book.lastDailySummaryDateIst !== ist.dateStr) {
     if (isTelegramConfigured()) {
       const res = await sendTelegram(formatDailyTelegram(book, statusObj, nowMs));
+      console.log(`Telegram daily recap (${ist.dateStr} IST):`, res.sent ? 'SENT' : `FAILED (${res.error || 'unknown'})`);
       if (res.sent) book.lastDailySummaryDateIst = ist.dateStr;
     } else {
+      console.log(`Telegram daily recap (${ist.dateStr} IST): SKIPPED (Telegram not configured)`);
       book.lastDailySummaryDateIst = ist.dateStr;
     }
   }
