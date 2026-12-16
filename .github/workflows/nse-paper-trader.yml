@@ -1,0 +1,59 @@
+name: NSE F&O 15-Min Paper Trader (+ 7 PM IST Recap)
+
+on:
+  schedule:
+    # Mon-Fri 08:30 to 16:15 IST (UTC 03:00 to 10:45) — every 15 min during NSE hours
+    - cron: '*/15 3-10 * * 1-5'
+    # Mon-Fri 19:00 IST (UTC 13:30) — Daily 7:00 PM Recap to Telegram
+    - cron: '30 13 * * 1-5'
+  workflow_dispatch:
+    inputs:
+      test_telegram:
+        description: 'Send a Telegram test message only'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nse-paper-trader
+  cancel-in-progress: false
+
+jobs:
+  run-cycle:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Test Telegram (optional)
+        if: ${{ inputs.test_telegram == true }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: node trader.mjs --test-telegram
+
+      - name: Run NSE F&O 15m paper-trading cycle
+        if: ${{ inputs.test_telegram != true }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: node trader.mjs --run
+
+      - name: Save updated portfolio & report
+        if: ${{ inputs.test_telegram != true }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/ reports/
+          if ! git diff --staged --quiet; then
+            git commit -m "NSE 15m paper tick [skip ci]"
+            git pull --rebase origin "${GITHUB_REF_NAME}" || true
+            git push
+          fi
