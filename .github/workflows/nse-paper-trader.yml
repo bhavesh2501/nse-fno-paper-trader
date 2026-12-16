@@ -2,14 +2,19 @@ name: NSE F&O 15-Min Paper Trader (+ 7 PM IST Recap)
 
 on:
   schedule:
-    # Mon-Fri 08:30 to 16:15 IST (UTC 03:00 to 10:45) — every 15 min during NSE hours
-    - cron: '*/15 3-10 * * 1-5'
-    # Mon-Fri 19:00 IST (UTC 13:30) — Daily 7:00 PM Recap to Telegram
-    - cron: '30 13 * * 1-5'
+    # Mon-Fri 08:32 to 16:17 IST (UTC 03:02 to 10:47) — off-peak minutes (+2m after 15m NSE bar close)
+    - cron: '2,17,32,47 3-10 * * 1-5'
+    # Mon-Fri 19:03 IST (UTC 13:33) + backup 19:35 IST (UTC 14:05) — Daily Recap to Telegram (deduped per day)
+    - cron: '33 13 * * 1-5'
+    - cron: '5 14 * * 1-5'
   workflow_dispatch:
     inputs:
       test_telegram:
         description: 'Send a Telegram test message only'
+        type: boolean
+        default: false
+      send_recap:
+        description: 'Send daily Telegram recap immediately'
         type: boolean
         default: false
 
@@ -39,15 +44,22 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: node trader.mjs --test-telegram
 
+      - name: Send Telegram recap (optional)
+        if: ${{ inputs.send_recap == true && inputs.test_telegram != true }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: node trader.mjs --recap
+
       - name: Run NSE F&O 15m paper-trading cycle
-        if: ${{ inputs.test_telegram != true }}
+        if: ${{ inputs.test_telegram != true && inputs.send_recap != true }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: node trader.mjs --run
 
       - name: Save updated portfolio & report
-        if: ${{ inputs.test_telegram != true }}
+        if: ${{ inputs.test_telegram != true && inputs.send_recap != true }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
