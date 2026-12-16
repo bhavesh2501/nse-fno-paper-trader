@@ -1,6 +1,6 @@
 {
   "createdAtIst": "2026-12-16 10:07 IST",
-  "lastRunIst": null,
+  "lastRunIst": "2026-12-16 10:25 IST",
   "lastDailySummaryDateIst": null,
   "tradeSeq": 0,
   "currency": "INR",
@@ -14,7 +14,19 @@
   "maxDrawdownPct": 0,
   "openPositions": [],
   "closedTrades": [],
-  "lastProcessedBar": {},
-  "lastVix": 14.0,
-  "recentRuns": []
+  "lastProcessedBar": {
+    "NIFTY": 1797396300000,
+    "BANKNIFTY": 1797396300000,
+    "ICICIBANK": 1797396300000,
+    "RELIANCE": 1797396300000,
+    "LT": 1797396300000,
+    "SBIN": 1797396300000
+  },
+  "lastVix": 14.640000343322754,
+  "recentRuns": [
+    {
+      "timeIst": "2026-12-16 10:25 IST",
+      "summary": "OPEN 15m (VIX 14.64%) | Equity INR 500000.00 | Open=0"
+    }
+  ]
 }
