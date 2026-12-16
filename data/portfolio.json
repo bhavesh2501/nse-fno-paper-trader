@@ -1,7 +1,7 @@
 {
   "createdAtIst": "2026-12-16 10:07 IST",
-  "lastRunIst": "2026-12-16 10:25 IST",
-  "lastDailySummaryDateIst": null,
+  "lastRunIst": "2026-12-16 21:23 IST",
+  "lastDailySummaryDateIst": "2026-12-16",
   "tradeSeq": 0,
   "currency": "INR",
   "startingCapital": 500000,
@@ -27,6 +27,10 @@
     {
       "timeIst": "2026-12-16 10:25 IST",
       "summary": "OPEN 15m (VIX 14.64%) | Equity INR 500000.00 | Open=0"
+    },
+    {
+      "timeIst": "2026-12-16 21:23 IST",
+      "summary": "CLOSED (Mon-Fri 09:15-15:25 IST) | Equity INR 500000.00 | Open=0"
     }
   ]
 }
