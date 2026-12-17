@@ -1,54 +1,39 @@
 {
   "createdAtIst": "2026-12-16 10:07 IST",
-  "lastRunIst": "2026-12-17 14:59 IST",
-  "lastDailySummaryDateIst": "2026-12-16",
+  "lastRunIst": "2026-12-17 21:30 IST",
+  "lastDailySummaryDateIst": "2026-12-17",
   "tradeSeq": 1,
   "currency": "INR",
   "startingCapital": 500000,
-  "cash": 500000,
+  "cash": 493323.844861305,
   "dayDateIst": "2026-12-17",
   "dayStartEquity": 500000,
-  "realizedPnl": 0,
-  "totalFees": 0,
+  "realizedPnl": -6676.155138694952,
+  "totalFees": 74.40010634612352,
   "peakEquity": 500000,
-  "maxDrawdownPct": 0.006452522603515535,
-  "openPositions": [
+  "maxDrawdownPct": 1.3352310277389945,
+  "openPositions": [],
+  "closedTrades": [
     {
       "id": "NSE-1",
       "strategyId": "vwap_ema_momentum",
       "symbol": "RELIANCE",
-      "instrument": "OPTION_BUY",
       "contractLabel": "RELIANCE 1240 PE",
-      "optionType": "PE",
-      "strike": 1240,
-      "expiryWeekday": 4,
       "side": "SHORT",
-      "lots": 3,
       "qty": 1500,
       "entryTime": 1797499791168,
-      "entrySpot": 1236.300048828125,
+      "exitTime": 1797523200208,
+      "entryTimeIst": "2026-12-17 14:59 IST",
+      "exitTimeIst": "2026-12-17 21:30 IST",
       "entryPrice": 13.62512557511565,
-      "currentPrice": 13.62512557511565,
-      "greeks": {
-        "delta": -0.5215481128097686,
-        "gamma": 0.012719781385646499,
-        "theta": -0.7666513443306305,
-        "vega": 0.6830762845509873,
-        "iv": 0.18264300069708503
-      },
-      "stopUnderlying": 1243.1457539978535,
-      "targetUnderlying": 1222.9085652464805,
-      "premiumStop": 9.265085391078642,
-      "initialRiskUnderlying": 6.84570516972849,
-      "trailAtrMult": 1.2,
-      "trailingActive": false,
-      "marginUsed": 20437.688362673474,
-      "entryFee": 32.26261301760408,
-      "unrealizedPnl": -32.26261301760408,
+      "exitPrice": 9.223955553549764,
+      "grossPnl": -6601.7550323488285,
+      "totalFee": 74.40010634612352,
+      "netPnl": -6676.155138694952,
+      "exitReason": "STOP_LOSS",
       "reason": "Downtrend EMA20 pullback below VWAP (ADX=26.0, RSI=43.4)"
     }
   ],
-  "closedTrades": [],
   "lastProcessedBar": {
     "NIFTY": 1797498900000,
     "BANKNIFTY": 1797498900000,
@@ -57,7 +42,7 @@
     "LT": 1797498900000,
     "SBIN": 1797498900000
   },
-  "lastVix": 14.207500457763672,
+  "lastVix": 14.162500381469727,
   "recentRuns": [
     {
       "timeIst": "2026-12-16 10:25 IST",
@@ -70,6 +55,10 @@
     {
       "timeIst": "2026-12-17 14:59 IST",
       "summary": "OPENED NSE SHORT RELIANCE 1240 PE x3 lots @ INR 13.63 | Spot 1236.3 | Downtrend EMA20 pullback below VWAP (ADX=26.0, RSI=43.4)"
+    },
+    {
+      "timeIst": "2026-12-17 21:30 IST",
+      "summary": "CLOSED NSE RELIANCE 1240 PE [STOP_LOSS] | Entry 13.63 -> Exit 9.22 | Net: INR -6676.16"
     }
   ]
 }

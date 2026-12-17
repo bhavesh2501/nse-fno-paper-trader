@@ -1,1 +1,2 @@
 trade_id,strategy,symbol,contract,side,qty,entry_time_ist,exit_time_ist,entry_price,exit_price,gross_pnl,fees,net_pnl,exit_reason,notes
+"NSE-1","vwap_ema_momentum","RELIANCE","RELIANCE 1240 PE","SHORT","1500","2026-12-17 14:59 IST","2026-12-17 21:30 IST","13.63","9.22","-6601.76","74.40","-6676.16","STOP_LOSS","Downtrend EMA20 pullback below VWAP (ADX=26.0, RSI=43.4)"
