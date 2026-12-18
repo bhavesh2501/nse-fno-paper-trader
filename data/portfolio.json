@@ -1,8 +1,8 @@
 {
   "createdAtIst": "2026-12-16 10:07 IST",
-  "lastRunIst": "2026-12-18 00:26 IST",
+  "lastRunIst": "2026-12-18 14:51 IST",
   "lastDailySummaryDateIst": "2026-12-17",
-  "tradeSeq": 1,
+  "tradeSeq": 2,
   "currency": "INR",
   "startingCapital": 500000,
   "cash": 493323.844861305,
@@ -11,8 +11,43 @@
   "realizedPnl": -6676.155138694952,
   "totalFees": 74.40010634612352,
   "peakEquity": 500000,
-  "maxDrawdownPct": 1.3352310277389945,
-  "openPositions": [],
+  "maxDrawdownPct": 1.3421384572890238,
+  "openPositions": [
+    {
+      "id": "NSE-2",
+      "strategyId": "vwap_ema_momentum",
+      "symbol": "RELIANCE",
+      "instrument": "OPTION_BUY",
+      "contractLabel": "RELIANCE 1260 CE",
+      "optionType": "CE",
+      "strike": 1260,
+      "expiryWeekday": 4,
+      "side": "LONG",
+      "lots": 5,
+      "qty": 2500,
+      "entryTime": 1797585669316,
+      "entrySpot": 1255.5,
+      "entryPrice": 9.691431833440635,
+      "currentPrice": 9.691431833440635,
+      "greeks": {
+        "delta": 0.4602491583917847,
+        "gamma": 0.014236358302891447,
+        "theta": -1.0233189825832474,
+        "vega": 0.6404288654613396,
+        "iv": 0.1728320266110366
+      },
+      "stopUnderlying": 1250.9506628047432,
+      "targetUnderlying": 1266.6985279061385,
+      "premiumStop": 6.590173646739633,
+      "initialRiskUnderlying": 4.5493371952568395,
+      "trailAtrMult": 1.2,
+      "trailingActive": false,
+      "marginUsed": 24228.57958360159,
+      "entryFee": 34.537147750160955,
+      "unrealizedPnl": -34.537147750160955,
+      "reason": "Uptrend EMA20 pullback above VWAP (ADX=36.7, RSI=60.7)"
+    }
+  ],
   "closedTrades": [
     {
       "id": "NSE-1",
@@ -35,14 +70,14 @@
     }
   ],
   "lastProcessedBar": {
-    "NIFTY": 1797498900000,
-    "BANKNIFTY": 1797498900000,
-    "ICICIBANK": 1797498900000,
-    "RELIANCE": 1797498900000,
-    "LT": 1797498900000,
-    "SBIN": 1797498900000
+    "NIFTY": 1797585300000,
+    "BANKNIFTY": 1797585300000,
+    "ICICIBANK": 1797585300000,
+    "RELIANCE": 1797585300000,
+    "LT": 1797585300000,
+    "SBIN": 1797585300000
   },
-  "lastVix": 14.162500381469727,
+  "lastVix": 13.524999618530273,
   "recentRuns": [
     {
       "timeIst": "2026-12-16 10:25 IST",
@@ -67,6 +102,10 @@
     {
       "timeIst": "2026-12-18 00:26 IST",
       "summary": "CLOSED (Mon-Fri 09:15-15:25 IST) | Equity INR 493323.84 | Open=0"
+    },
+    {
+      "timeIst": "2026-12-18 14:51 IST",
+      "summary": "OPENED NSE LONG RELIANCE 1260 CE x5 lots @ INR 9.69 | Spot 1255.5 | Uptrend EMA20 pullback above VWAP (ADX=36.7, RSI=60.7)"
     }
   ]
 }
