@@ -1,17 +1,17 @@
 # Indian NSE F&O Paper Trading (15-Min) — Live Report
 
-- **Last Updated**: 2026-12-18 23:46 IST
+- **Last Updated**: 2026-12-19 00:15 IST
 - **Mode**: Paper Trading ONLY (Zero Real Money / Simulated NSE Brokerage, STT & Slippage)
 - **Market Status**: CLOSED (Mon-Fri 09:15-15:25 IST)
 - **Watchlist**: NIFTY, BANKNIFTY, ICICIBANK, RELIANCE, LT, SBIN
 
 ---
 
-## 1. Portfolio Snapshot (2026-12-18 IST)
+## 1. Portfolio Snapshot (2026-12-19 IST)
 
 | Starting Capital | Current Equity | Today's PnL | Total Net PnL | Unrealized | Closed Trades | Win Rate | Max DD | Total Fees |
 |---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| INR 500000.00 | **INR 486781.17** | -6542.67 (-1.33%) | -13218.83 (-2.64%) | 0.00 | 2 | 0.0% | 2.64% | 157.37 |
+| INR 500000.00 | **INR 486781.17** | +0.00 (0.00%) | -13218.83 (-2.64%) | 0.00 | 2 | 0.0% | 2.64% | 157.37 |
 
 ---
 
@@ -25,14 +25,13 @@ _No open positions._
 
 ---
 
-## 4. Today's Closed Trades (2026-12-18 IST)
-| ID | Contract | Strategy | Side | Entry -> Exit | Exit Reason | Fees | Net PnL |
-|---|---|---|---|---|---|---:|---:|
-| NSE-2 | RELIANCE 1260 CE | `vwap_ema_momentum` | LONG | 9.69 -> 7.11 | STOP_LOSS | INR 82.97 | INR -6542.67 |
+## 4. Today's Closed Trades (2026-12-19 IST)
+_No closed trades today yet._
 
 ---
 
 ## 5. Recent 15-Minute Activity
+- **2026-12-19 00:15 IST**: CLOSED (Mon-Fri 09:15-15:25 IST) | Equity INR 486781.17 | Open=0
 - **2026-12-18 23:46 IST**: CLOSED (Mon-Fri 09:15-15:25 IST) | Equity INR 486781.17 | Open=0
 - **2026-12-18 21:24 IST**: CLOSED NSE RELIANCE 1260 CE [STOP_LOSS] | Entry 9.69 -> Exit 7.11 | Net: INR -6542.67
 - **2026-12-18 14:51 IST**: OPENED NSE LONG RELIANCE 1260 CE x5 lots @ INR 9.69 | Spot 1255.5 | Uptrend EMA20 pullback above VWAP (ADX=36.7, RSI=60.7)
