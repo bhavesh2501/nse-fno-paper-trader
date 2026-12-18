@@ -1,8 +1,8 @@
 # Indian NSE F&O Paper Trading (15-Min) — Live Report
 
-- **Last Updated**: 2026-12-18 21:24 IST
+- **Last Updated**: 2026-12-18 23:46 IST
 - **Mode**: Paper Trading ONLY (Zero Real Money / Simulated NSE Brokerage, STT & Slippage)
-- **Market Status**: CLOSED (Positions Updated)
+- **Market Status**: CLOSED (Mon-Fri 09:15-15:25 IST)
 - **Watchlist**: NIFTY, BANKNIFTY, ICICIBANK, RELIANCE, LT, SBIN
 
 ---
@@ -33,6 +33,7 @@ _No open positions._
 ---
 
 ## 5. Recent 15-Minute Activity
+- **2026-12-18 23:46 IST**: CLOSED (Mon-Fri 09:15-15:25 IST) | Equity INR 486781.17 | Open=0
 - **2026-12-18 21:24 IST**: CLOSED NSE RELIANCE 1260 CE [STOP_LOSS] | Entry 9.69 -> Exit 7.11 | Net: INR -6542.67
 - **2026-12-18 14:51 IST**: OPENED NSE LONG RELIANCE 1260 CE x5 lots @ INR 9.69 | Spot 1255.5 | Uptrend EMA20 pullback above VWAP (ADX=36.7, RSI=60.7)
 - **2026-12-18 00:26 IST**: CLOSED (Mon-Fri 09:15-15:25 IST) | Equity INR 493323.84 | Open=0

@@ -1,6 +1,6 @@
 {
   "createdAtIst": "2026-12-16 10:07 IST",
-  "lastRunIst": "2026-12-18 21:24 IST",
+  "lastRunIst": "2026-12-18 23:46 IST",
   "lastDailySummaryDateIst": "2026-12-18",
   "tradeSeq": 2,
   "currency": "INR",
@@ -94,6 +94,10 @@
     {
       "timeIst": "2026-12-18 21:24 IST",
       "summary": "CLOSED NSE RELIANCE 1260 CE [STOP_LOSS] | Entry 9.69 -> Exit 7.11 | Net: INR -6542.67"
+    },
+    {
+      "timeIst": "2026-12-18 23:46 IST",
+      "summary": "CLOSED (Mon-Fri 09:15-15:25 IST) | Equity INR 486781.17 | Open=0"
     }
   ]
 }
