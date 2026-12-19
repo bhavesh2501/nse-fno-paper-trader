@@ -263,6 +263,8 @@ async function runCycle(book, activeStrats, cfg, nowMs, events, tradeAlerts) {
         const msg = `OPENED NSE ${pos.side} ${pos.contractLabel} x${pos.lots} lots @ INR ${pos.entryPrice.toFixed(2)} | Spot ${liveBar.close.toFixed(1)} | ${sig.reason}`;
         events.push(msg);
         tradeAlerts.push(msg);
+      } else {
+        events.push(`[SKIP] ${symbol} ${sig.side} ${sig.instrument} skipped (1 lot exceeds free margin INR ${freeMargin.toFixed(0)})`);
       }
     }
   }
