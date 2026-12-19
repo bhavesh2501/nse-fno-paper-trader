@@ -1,107 +1,20 @@
 {
-  "createdAtIst": "2026-12-16 10:07 IST",
-  "lastRunIst": "2026-12-19 00:15 IST",
-  "lastDailySummaryDateIst": "2026-12-18",
-  "tradeSeq": 2,
+  "createdAtIst": "2026-12-17 00:15 IST",
+  "lastRunIst": null,
+  "lastDailySummaryDateIst": null,
+  "tradeSeq": 0,
   "currency": "INR",
-  "startingCapital": 500000,
-  "cash": 486781.1707104129,
-  "dayDateIst": "2026-12-19",
-  "dayStartEquity": 486781.1707104129,
-  "realizedPnl": -13218.829289587069,
-  "totalFees": 157.36745053932876,
-  "peakEquity": 500000,
-  "maxDrawdownPct": 2.64376585791742,
+  "startingCapital": 10000,
+  "cash": 10000,
+  "dayDateIst": "2026-12-17",
+  "dayStartEquity": 10000,
+  "realizedPnl": 0,
+  "totalFees": 0,
+  "peakEquity": 10000,
+  "maxDrawdownPct": 0,
   "openPositions": [],
-  "closedTrades": [
-    {
-      "id": "NSE-1",
-      "strategyId": "vwap_ema_momentum",
-      "symbol": "RELIANCE",
-      "contractLabel": "RELIANCE 1240 PE",
-      "side": "SHORT",
-      "qty": 1500,
-      "entryTime": 1797499791168,
-      "exitTime": 1797523200208,
-      "entryTimeIst": "2026-12-17 14:59 IST",
-      "exitTimeIst": "2026-12-17 21:30 IST",
-      "entryPrice": 13.62512557511565,
-      "exitPrice": 9.223955553549764,
-      "grossPnl": -6601.7550323488285,
-      "totalFee": 74.40010634612352,
-      "netPnl": -6676.155138694952,
-      "exitReason": "STOP_LOSS",
-      "reason": "Downtrend EMA20 pullback below VWAP (ADX=26.0, RSI=43.4)"
-    },
-    {
-      "id": "NSE-2",
-      "strategyId": "vwap_ema_momentum",
-      "symbol": "RELIANCE",
-      "contractLabel": "RELIANCE 1260 CE",
-      "side": "LONG",
-      "qty": 2500,
-      "entryTime": 1797585669316,
-      "exitTime": 1797609297637,
-      "entryTimeIst": "2026-12-18 14:51 IST",
-      "exitTimeIst": "2026-12-18 21:24 IST",
-      "entryPrice": 9.691431833440635,
-      "exitPrice": 7.107549110761071,
-      "grossPnl": -6459.70680669891,
-      "totalFee": 82.96734419320524,
-      "netPnl": -6542.674150892116,
-      "exitReason": "STOP_LOSS",
-      "reason": "Uptrend EMA20 pullback above VWAP (ADX=36.7, RSI=60.7)"
-    }
-  ],
-  "lastProcessedBar": {
-    "NIFTY": 1797585300000,
-    "BANKNIFTY": 1797585300000,
-    "ICICIBANK": 1797585300000,
-    "RELIANCE": 1797585300000,
-    "LT": 1797585300000,
-    "SBIN": 1797585300000
-  },
-  "lastVix": 13.392499923706055,
-  "recentRuns": [
-    {
-      "timeIst": "2026-12-16 10:25 IST",
-      "summary": "OPEN 15m (VIX 14.64%) | Equity INR 500000.00 | Open=0"
-    },
-    {
-      "timeIst": "2026-12-16 21:23 IST",
-      "summary": "CLOSED (Mon-Fri 09:15-15:25 IST) | Equity INR 500000.00 | Open=0"
-    },
-    {
-      "timeIst": "2026-12-17 14:59 IST",
-      "summary": "OPENED NSE SHORT RELIANCE 1240 PE x3 lots @ INR 13.63 | Spot 1236.3 | Downtrend EMA20 pullback below VWAP (ADX=26.0, RSI=43.4)"
-    },
-    {
-      "timeIst": "2026-12-17 21:30 IST",
-      "summary": "CLOSED NSE RELIANCE 1240 PE [STOP_LOSS] | Entry 13.63 -> Exit 9.22 | Net: INR -6676.16"
-    },
-    {
-      "timeIst": "2026-12-18 00:03 IST",
-      "summary": "CLOSED (Mon-Fri 09:15-15:25 IST) | Equity INR 493323.84 | Open=0"
-    },
-    {
-      "timeIst": "2026-12-18 00:26 IST",
-      "summary": "CLOSED (Mon-Fri 09:15-15:25 IST) | Equity INR 493323.84 | Open=0"
-    },
-    {
-      "timeIst": "2026-12-18 14:51 IST",
-      "summary": "OPENED NSE LONG RELIANCE 1260 CE x5 lots @ INR 9.69 | Spot 1255.5 | Uptrend EMA20 pullback above VWAP (ADX=36.7, RSI=60.7)"
-    },
-    {
-      "timeIst": "2026-12-18 21:24 IST",
-      "summary": "CLOSED NSE RELIANCE 1260 CE [STOP_LOSS] | Entry 9.69 -> Exit 7.11 | Net: INR -6542.67"
-    },
-    {
-      "timeIst": "2026-12-18 23:46 IST",
-      "summary": "CLOSED (Mon-Fri 09:15-15:25 IST) | Equity INR 486781.17 | Open=0"
-    },
-    {
-      "timeIst": "2026-12-19 00:15 IST",
-      "summary": "CLOSED (Mon-Fri 09:15-15:25 IST) | Equity INR 486781.17 | Open=0"
-    }
-  ]
+  "closedTrades": [],
+  "lastProcessedBar": {},
+  "lastVix": 14.64,
+  "recentRuns": []
 }
