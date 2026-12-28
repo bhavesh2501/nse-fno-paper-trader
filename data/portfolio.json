@@ -1,12 +1,12 @@
 {
   "createdAtIst": "2026-12-17 00:15 IST",
-  "lastRunIst": "2026-12-26 01:12 IST",
+  "lastRunIst": "2026-12-28 16:34 IST",
   "lastDailySummaryDateIst": "2026-12-25",
   "tradeSeq": 0,
   "currency": "INR",
   "startingCapital": 10000,
   "cash": 10000,
-  "dayDateIst": "2026-12-26",
+  "dayDateIst": "2026-12-28",
   "dayStartEquity": 10000,
   "realizedPnl": 0,
   "totalFees": 0,
@@ -106,6 +106,10 @@
     },
     {
       "timeIst": "2026-12-26 01:12 IST",
+      "summary": "CLOSED (Mon-Fri 09:15-15:25 IST) | Equity INR 10000.00 | Open=0"
+    },
+    {
+      "timeIst": "2026-12-28 16:34 IST",
       "summary": "CLOSED (Mon-Fri 09:15-15:25 IST) | Equity INR 10000.00 | Open=0"
     }
   ]
