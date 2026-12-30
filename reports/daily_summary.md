@@ -1,13 +1,13 @@
 # Indian NSE F&O Paper Trading (15-Min) — Live Report
 
-- **Last Updated**: 2026-12-30 23:26 IST
+- **Last Updated**: 2026-12-31 04:18 IST
 - **Mode**: Paper Trading ONLY (Zero Real Money / Simulated NSE Brokerage, STT & Slippage)
 - **Market Status**: CLOSED (Mon-Fri 09:15-15:25 IST)
 - **Watchlist**: NIFTY, BANKNIFTY, ICICIBANK, RELIANCE, LT, SBIN
 
 ---
 
-## 1. Portfolio Snapshot (2026-12-30 IST)
+## 1. Portfolio Snapshot (2026-12-31 IST)
 
 | Starting Capital | Current Equity | Today's PnL | Total Net PnL | Unrealized | Closed Trades | Win Rate | Max DD | Total Fees |
 |---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -25,12 +25,13 @@ _No open positions._
 
 ---
 
-## 4. Today's Closed Trades (2026-12-30 IST)
+## 4. Today's Closed Trades (2026-12-31 IST)
 _No closed trades today yet._
 
 ---
 
 ## 5. Recent 15-Minute Activity
+- **2026-12-31 04:18 IST**: CLOSED (Mon-Fri 09:15-15:25 IST) | Equity INR 10000.00 | Open=0
 - **2026-12-30 23:26 IST**: CLOSED (Mon-Fri 09:15-15:25 IST) | Equity INR 10000.00 | Open=0
 - **2026-12-30 15:59 IST**: CLOSED (Mon-Fri 09:15-15:25 IST) | Equity INR 10000.00 | Open=0
 - **2026-12-30 02:38 IST**: CLOSED (Mon-Fri 09:15-15:25 IST) | Equity INR 10000.00 | Open=0
@@ -42,4 +43,3 @@ _No closed trades today yet._
 - **2026-12-28 16:34 IST**: CLOSED (Mon-Fri 09:15-15:25 IST) | Equity INR 10000.00 | Open=0
 - **2026-12-26 01:12 IST**: CLOSED (Mon-Fri 09:15-15:25 IST) | Equity INR 10000.00 | Open=0
 - **2026-12-26 00:54 IST**: CLOSED (Mon-Fri 09:15-15:25 IST) | Equity INR 10000.00 | Open=0
-- **2026-12-25 22:45 IST**: CLOSED (Mon-Fri 09:15-15:25 IST) | Equity INR 10000.00 | Open=0
