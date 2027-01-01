@@ -1,6 +1,6 @@
 {
   "createdAtIst": "2026-12-17 00:15 IST",
-  "lastRunIst": "2027-01-02 02:27 IST",
+  "lastRunIst": "2027-01-02 02:44 IST",
   "lastDailySummaryDateIst": "2026-12-31",
   "tradeSeq": 0,
   "currency": "INR",
@@ -170,6 +170,10 @@
     },
     {
       "timeIst": "2027-01-02 02:27 IST",
+      "summary": "CLOSED (Mon-Fri 09:15-15:25 IST) | Equity INR 10000.00 | Open=0"
+    },
+    {
+      "timeIst": "2027-01-02 02:44 IST",
       "summary": "CLOSED (Mon-Fri 09:15-15:25 IST) | Equity INR 10000.00 | Open=0"
     }
   ]
